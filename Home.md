@@ -1,3 +1,3 @@
 Welcome to the -idena-win-node-updater wiki!
 How does It work?
-Frist few versions are manlily coded in PowerShell script download the latest idea node from GitHub remove the old one and rename the new one. The latest versions (Linux not included) check for the new version and download new version automatically without the user doing it manually when a new version is out my script will stop node download new script rename it and run it.
+Frist few versions are manlily coded in PowerShell.Script download the latest idena node from GitHub remove the old one and rename the new one. The latest versions (Linux not included) check for the new version and download new version automatically without the user doing it manually when a new version is out my script will stop node download new script rename it and run it.
